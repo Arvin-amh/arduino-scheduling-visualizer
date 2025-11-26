@@ -1,0 +1,47 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Ground" CircId="Ground-4" mainComp="false" Show_id="false" Show_Val="false" Pos="8,-8" rotation="0" hflip="1" vflip="1" label="Ground-4" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Push" CircId="Push-5" mainComp="false" Show_id="true" Show_Val="false" Pos="-164,36" rotation="0" hflip="1" vflip="1" label="start" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="Push-6" mainComp="false" Show_id="true" Show_Val="false" Pos="-96,72" rotation="0" hflip="1" vflip="1" label="next" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="Push-7" mainComp="false" Show_id="true" Show_Val="false" Pos="-52,144" rotation="0" hflip="1" vflip="1" label="interrupt" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Hd44780" CircId="Hd44780-8" mainComp="false" Show_id="true" Show_Val="false" Pos="-16,-100" rotation="0" hflip="1" vflip="1" label="Hd44780-8" idLabPos="228.354,-101.742" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="4" Cols="16" />
+
+<item itemtype="Subcircuit" CircId="Uno-3" mainComp="false" Show_id="true" Show_Val="false" Pos="124,-12" rotation="0" hflip="1" vflip="1" label="Uno-3" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Logic_Symbol="false">
+<mainCompProps MainCompId="mega328-109" Frequency="16 MHz" Program="../Document/newriz/project/build/arduino.avr.uno/project.ino.hex" Auto_Load="true" saveEepr="true" MainMcu="true" SerialMon="-1" />
+</item>
+
+<item itemtype="WS2812" CircId="WS2812-26" mainComp="false" Show_id="false" Show_Val="false" Pos="-252,-200" rotation="0" hflip="1" vflip="1" label="WS2812-26" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="9" Cols="20" RstTime="50 _µs" T0H="400 _ns" T0L="850 _ns" T1H="850 _ns" T1H="400 _ns" />
+
+<item itemtype="Connector" uid="connector-27" startpinid="Hd44780-8-dataPin7" endpinid="Uno-3-12" pointList="80,-92,80,108,132,108" />
+
+<item itemtype="Connector" uid="connector-28" startpinid="Hd44780-8-dataPin6" endpinid="Uno-3-11" pointList="72,-92,72,100,132,100" />
+
+<item itemtype="Connector" uid="connector-30" startpinid="Hd44780-8-dataPin4" endpinid="Uno-3-9" pointList="56,-92,56,84,132,84" />
+
+<item itemtype="Connector" uid="connector-32" startpinid="Hd44780-8-PinRS" endpinid="Uno-3-7" pointList="0,-92,0,60,132,60" />
+
+<item itemtype="Connector" uid="connector-33" startpinid="Push-7-switch0pinN" endpinid="Uno-3-2" pointList="-36,144,-36,20,132,20" />
+
+<item itemtype="Connector" uid="connector-34" startpinid="Uno-3-5" endpinid="Push-6-switch0pinN" pointList="132,44,-80,44,-80,72" />
+
+<item itemtype="Connector" uid="connector-35" startpinid="Push-5-switch0pinN" endpinid="Uno-3-4" pointList="-148,36,132,36" />
+
+<item itemtype="Connector" uid="connector-36" startpinid="Push-6-pinP0" endpinid="Uno-3-GND1" pointList="-112,72,-112,172,276,172,276,76" />
+
+<item itemtype="Connector" uid="connector-37" startpinid="Push-7-pinP0" endpinid="Uno-3-GND2" pointList="-68,144,132,144,132,124" />
+
+<item itemtype="Connector" uid="connector-39" startpinid="Push-5-pinP0" endpinid="Uno-3-GND0" pointList="-180,36,-180,192,276,192,276,68" />
+
+<item itemtype="Connector" uid="connector-38" startpinid="Hd44780-8-PinRW" endpinid="Ground-4-Gnd" pointList="8,-92,8,-24" />
+
+<item itemtype="Connector" uid="connector-31" startpinid="Hd44780-8-PinEn" endpinid="Uno-3-8" pointList="16,-92,16,76,132,76" />
+
+<item itemtype="Connector" uid="connector-29" startpinid="Hd44780-8-dataPin5" endpinid="Uno-3-10" pointList="64,-92,64,92,132,92" />
+
+<item itemtype="Connector" uid="Connector-113" startpinid="WS2812-26-InPin" endpinid="Uno-3-13" pointList="-264,-200,-368,-200,-368,116,132,116" />
+
+</circuit>
