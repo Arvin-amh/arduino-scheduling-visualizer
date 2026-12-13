@@ -14,7 +14,6 @@ An Arduino Uno simulation that displays the execution order of tasks under FCFS,
 - `project/project.ino` — Task presets, scheduler implementations, display rendering, and button handling.
 - `Arvin.sim1` — SimulIDE circuit.
 - `project/build/arduino.avr.uno/` — Compiled firmware used for the simulation.
-- `MidTermProject_Report.pdf` — Circuit and scheduler screenshots.
 
 ## Run or reproduce
 
@@ -22,4 +21,4 @@ Open `project/project.ino` in Arduino IDE, choose Arduino Uno, install Adafruit 
 
 ## Notes
 
-Use the circuit controls to switch scheduling policies and task presets. The report documents the expected matrix rows for comparing each policy.
+Use the circuit controls to switch scheduling policies and task presets. Compare the matrix rows across the five policies for the same task set.
